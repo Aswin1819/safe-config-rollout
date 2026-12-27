@@ -1,0 +1,3848 @@
+{
+ "date": "2026-12-27",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "threads": 16,
+  "memoryGB": 13.7,
+  "node": "v24.15.0"
+ },
+ "seeds": [
+  201,
+  202,
+  203,
+  204,
+  205
+ ],
+ "rows": [
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.07,
+   "outageMin": 0.069,
+   "outageMax": 0.07,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 7,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "isolated": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "only-we-are-cut-off": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 15.518,
+   "outageMin": 15.259,
+   "outageMax": 15.753,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 19,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "my-turn": 19,
+    "peer-got-better": 149.8,
+    "sick-here-only": 31.2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "hold-limit": 18
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "hold-limit": 40
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 30.6,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 30.6
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 40.663,
+   "outageMin": 39.581,
+   "outageMax": 41.098,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 461,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 26,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 26
+   }
+  },
+  {
+   "part": "complete",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.06,
+   "outageMin": 0.06,
+   "outageMax": 0.061,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 6,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.05,
+   "outageMin": 0.049,
+   "outageMax": 0.051,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 2
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.05,
+   "outageMin": 0.049,
+   "outageMax": 0.05,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 2
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 2
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 4.987,
+   "outageMin": 4.978,
+   "outageMax": 5,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 200
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.09,
+   "outageMin": 0.09,
+   "outageMax": 0.091,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 9,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 2
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 18
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "lease": 40
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 200
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 85.87,
+   "outageMin": 85.844,
+   "outageMax": 85.879,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 461,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "sick-and-cut-off": 200
+   }
+  },
+  {
+   "part": "without asking peers (watchdog)",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.06,
+   "outageMin": 0.06,
+   "outageMax": 0.061,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 6,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 2.997,
+   "outageMin": 2.991,
+   "outageMax": 3.004,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 300,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 2
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 2.996,
+   "outageMin": 2.988,
+   "outageMax": 3.002,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 300,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 2
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 2
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 460.318,
+   "outageMin": 460.272,
+   "outageMax": 460.483,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 1,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 3.097,
+   "outageMin": 3.092,
+   "outageMax": 3.101,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 320,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 2
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "lease": 18
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "lease": 40
+   }
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 34.337,
+   "outageMin": 34.314,
+   "outageMax": 34.358,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 360,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without asking peers (timer)",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.06,
+   "outageMin": 0.06,
+   "outageMax": 0.061,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 6,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 6.99,
+   "outageMin": 6.982,
+   "outageMax": 7,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0.01,
+   "split": 5,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 6.99,
+   "outageMin": 6.981,
+   "outageMax": 6.995,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0.01,
+   "split": 5,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0.01,
+   "split": 5,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 460.318,
+   "outageMin": 460.272,
+   "outageMax": 460.483,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 1,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 3.137,
+   "outageMin": 3.131,
+   "outageMax": 3.141,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 314,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 669,
+   "stranded": 0,
+   "split": 5,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 546,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 34.337,
+   "outageMin": 34.314,
+   "outageMax": 34.358,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 360,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without any local undo",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0.065,
+   "outageMin": 0.062,
+   "outageMax": 0.073,
+   "worstCells": 0.1,
+   "reached": 0.1,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 18
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.07,
+   "outageMin": 0.069,
+   "outageMax": 0.07,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 7,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "isolated": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "only-we-are-cut-off": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 15.518,
+   "outageMin": 15.259,
+   "outageMax": 15.753,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 19,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "my-turn": 19,
+    "peer-got-better": 149.8,
+    "sick-here-only": 31.2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "hold-limit": 18
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "hold-limit": 40
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 30.6,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 30.6
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 40.663,
+   "outageMin": 39.581,
+   "outageMax": 41.098,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 461,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 26,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 26
+   }
+  },
+  {
+   "part": "without capacity forecast",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.083,
+   "outageMin": 0.069,
+   "outageMax": 0.095,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0.627,
+   "outageMin": 0.623,
+   "outageMax": 0.631,
+   "worstCells": 0.1,
+   "reached": 0.1,
+   "restore": 6,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.07,
+   "outageMin": 0.069,
+   "outageMax": 0.07,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 7,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "isolated": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "only-we-are-cut-off": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 15.518,
+   "outageMin": 15.259,
+   "outageMax": 15.753,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 19,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "my-turn": 19,
+    "peer-got-better": 149.8,
+    "sick-here-only": 31.2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "hold-limit": 18
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "hold-limit": 40
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 30.6,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 30.6
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 40.663,
+   "outageMin": 39.581,
+   "outageMax": 41.098,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 461,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 26,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 26
+   }
+  },
+  {
+   "part": "without mixture check",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.282,
+   "outageMin": 0.082,
+   "outageMax": 0.637,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 15,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 1,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.07,
+   "outageMin": 0.069,
+   "outageMax": 0.07,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 7,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "isolated": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "only-we-are-cut-off": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 15.518,
+   "outageMin": 15.259,
+   "outageMax": 15.753,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 19,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "my-turn": 19,
+    "peer-got-better": 149.8,
+    "sick-here-only": 31.2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "hold-limit": 18
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "hold-limit": 40
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 251,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": 194,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 30.6,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 30.6
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 40.663,
+   "outageMin": 39.581,
+   "outageMax": 41.098,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 461,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 26,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 26
+   }
+  },
+  {
+   "part": "without cell check",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 4.361,
+   "outageMin": 4.349,
+   "outageMax": 4.367,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 12,
+   "neverRestored": 0,
+   "delivered": 266,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "crash",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "empty",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "leak",
+   "runs": 5,
+   "outage": 0.107,
+   "outageMin": 0.069,
+   "outageMax": 0.154,
+   "worstCells": 0.1,
+   "reached": 1,
+   "restore": 5,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 3,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "overload",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "uplinks",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "refused": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "cut",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.04,
+   "outageMax": 0.04,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "cut-all",
+   "runs": 5,
+   "outage": 0.07,
+   "outageMin": 0.069,
+   "outageMax": 0.07,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 7,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "isolated": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "cut-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.01,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "only-we-are-cut-off": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "expiry",
+   "runs": 5,
+   "outage": 15.518,
+   "outageMin": 15.259,
+   "outageMax": 15.753,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 19,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 200,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "my-turn": 19,
+    "peer-got-better": 149.8,
+    "sick-here-only": 31.2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "control-gone",
+   "runs": 5,
+   "outage": 0.04,
+   "outageMin": 0.039,
+   "outageMax": 0.041,
+   "worstCells": 0.1,
+   "reached": 0.01,
+   "restore": 4,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 2,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "sick-here-only": 2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "kills-control",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 0.1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 18.2,
+   "controlLost": 300,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {
+    "hold-limit": 18.2
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-emergency",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 20,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-control-2m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 246,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-control-7m",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 554,
+   "deliveredRuns": 5,
+   "localUndos": 40,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "hold-limit": 40
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-partition",
+   "runs": 5,
+   "outage": 0,
+   "outageMin": 0,
+   "outageMax": 0,
+   "worstCells": 0,
+   "reached": 1,
+   "restore": 0,
+   "neverRestored": 0,
+   "delivered": 216,
+   "deliveredRuns": 5,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-dependency",
+   "runs": 5,
+   "outage": 29.956,
+   "outageMin": 29.938,
+   "outageMax": 29.966,
+   "worstCells": 1,
+   "reached": 0.3,
+   "restore": 60,
+   "neverRestored": 0,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "good-both",
+   "runs": 5,
+   "outage": 59.931,
+   "outageMin": 59.908,
+   "outageMax": 59.969,
+   "worstCells": 1,
+   "reached": 1,
+   "restore": 120,
+   "neverRestored": 0,
+   "delivered": 120,
+   "deliveredRuns": 5,
+   "localUndos": 30.6,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "done": 5
+   },
+   "reasons": {
+    "my-turn": 30.6
+   }
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "fix-both",
+   "runs": 5,
+   "outage": 297.706,
+   "outageMin": 297.689,
+   "outageMax": 297.717,
+   "worstCells": 1,
+   "reached": 0.1,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  },
+  {
+   "part": "random shares instead of cells",
+   "policy": "full",
+   "scenario": "fix",
+   "runs": 5,
+   "outage": 279.72,
+   "outageMin": 279.718,
+   "outageMax": 279.722,
+   "worstCells": 1,
+   "reached": 0.1,
+   "restore": null,
+   "neverRestored": 5,
+   "delivered": null,
+   "deliveredRuns": 0,
+   "localUndos": 0,
+   "controlLost": 0,
+   "stranded": 0,
+   "split": 0,
+   "finals": {
+    "undone": 5
+   },
+   "reasons": {}
+  }
+ ]
+}

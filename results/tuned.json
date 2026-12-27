@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-27",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "threads": 16,
+  "memoryGB": 13.7,
+  "node": "v24.15.0"
+ },
+ "seeds": [
+  101,
+  102,
+  103
+ ],
+ "chosen": {
+  "timer": {
+   "lease": 300000,
+   "confirm": "wave"
+  },
+  "watchdog": {
+   "lease": 300000,
+   "confirm": "wave"
+  },
+  "full": {
+   "lease": 300000,
+   "turns": 120000,
+   "confirm": "wave"
+  }
+ },
+ "tried": [
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 15000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 676.25
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 15000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 685.639
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 672.811
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 681.6
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 665.927
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 673.518
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 652.159
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 657.356
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 300000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 628.804
+  },
+  {
+   "policy": "cells-timer",
+   "timing": {
+    "lease": 300000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 628.804
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 15000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 272.05
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 15000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 281.438
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 268.161
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 276.951
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 260.377
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 267.969
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 244.813
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 250.01
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 300000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 216.069
+  },
+  {
+   "policy": "cells-watchdog",
+   "timing": {
+    "lease": 300000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 216.069
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 199.738
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 195.295
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 193.557
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 200.419
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 195.079
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 15000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 193.831
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 198.829
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 194.232
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 192.256
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 199.205
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 194.56
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 30000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 193.27
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 196.892
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 192.164
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 190.915
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 197.129
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 192.086
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 60000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 191.289
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 192.732
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 188.061
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 186.974
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 193.052
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 188.521
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 120000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 187.1
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 185.34
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 181.447
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "wave"
+   },
+   "score": 181.167
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 30000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 185.34
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 60000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 181.447
+  },
+  {
+   "policy": "full",
+   "timing": {
+    "lease": 300000,
+    "turns": 120000
+   },
+   "change": {
+    "confirm": "end"
+   },
+   "score": 181.167
+  }
+ ]
+}

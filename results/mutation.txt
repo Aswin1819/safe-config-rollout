@@ -1,0 +1,27 @@
+caught  I1 accept unsigned configuration  <- I1: refuses what the author or the control plane did not sign
+caught  I1 accept unsigned directives  <- I1: a used signature does not make a different directive genuine
+caught  I1 trust a signature seen before, whatever it covers  <- I1: a used signature does not make a different directive genuine
+caught  I1 let a message replace a stored version  <- I1: a stored version cannot be replaced by a forged bundle of the same number
+caught  I5 forget what was sent  <- I4, I6, I8: the control plane may die at any save, before or after it is stored
+caught  I7 go back to a version that was never accepted  <- I7: a change on top of an unaccepted trial still goes back to the last accepted version
+caught  I2 undo accepted changes on silence  <- random histories hold for every policy with waves and a local rule
+caught  I2 undo although the control plane is there  <- random histories hold for every policy with waves and a local rule
+caught  I3 hold a trial for ever  <- random histories hold when messages are late, repeated and out of order
+caught  I3 a restart extends the trial  <- random histories hold when messages are late, repeated and out of order
+caught  I4 accept old directives  <- I2, I4: a clock jump either way does not undo an accepted version or let an old directive in
+caught  I4 reuse numbers after a restart  <- I4, I6, I8: the control plane may die at any save, before or after it is stored
+caught  I5 count on the best version, not the worst  <- I5: a node that took a change but never said so is counted by the capacity check
+caught  I5 skip the undo mix  <- I5: a node that took a change but never said so is counted by the capacity check
+caught  I6 forget to store the decision  <- I6: a decision to undo is on disk before any node is told, and survives a restart
+caught  I7 apply before saving  <- I7: the way back is on disk before the change is applied
+caught  I7 drop the old version  <- a crash at any save, stored or not, leaves an accepted version or a trial with a way back
+caught  I6 believe a decision that could not be stored  <- I6, I7: if storing fails, neither the control plane nor a node believes what it could not store
+caught  I7 believe a change that could not be stored  <- I6, I7: if storing fails, neither the control plane nor a node believes what it could not store
+caught  I5 count on dead nodes  <- I5: silent nodes are not counted on, and a cell that is short anyway does not block others
+MISSED  A wave passes although nobody in it serves users
+caught  I8 never repair a drifted node  <- random histories hold when messages are late, repeated and out of order
+caught  A wave passes on silence  <- random histories hold for every policy with waves and a local rule
+caught  Old answers count as evidence  <- compare: answers older than the trouble do not count
+caught  An idle node counts as proof  <- compare: answers older than the trouble do not count
+
+24 of 25 caught

@@ -1,0 +1,24 @@
+{
+  "name": "safe-config-rollout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Spreading configuration quickly while containing and undoing harmful changes, even when the delivery path is broken",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "devDependencies": { "@types/node": "24.10.1", "typescript": "5.9.3" },
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.ts\"",
+    "typecheck": "tsc -p .",
+    "test:integration": "node --test --test-concurrency=1 \"tests/integration/*.test.ts\" \"tests/failure/*.test.ts\"",
+    "demo": "node experiments/demo.ts",
+    "tune": "node experiments/sims.ts tune",
+    "compare": "node experiments/sims.ts compare",
+    "ablation": "node experiments/sims.ts ablation",
+    "chaos": "node experiments/sims.ts chaos",
+    "simulated": "sh experiments/all.sh && node experiments/heldout.ts",
+    "real": "node experiments/real.ts",
+    "mutation": "node tests/mutation.mjs",
+    "report": "node experiments/report.ts"
+  }
+}

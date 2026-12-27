@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-27",
+ "machine": {
+  "cpu": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "threads": 16,
+  "memoryGB": 13.7,
+  "node": "v24.15.0"
+ },
+ "histories": 1500,
+ "firstSeed": 10001,
+ "changes": 20018,
+ "restarts": 14937,
+ "localUndos": 30539,
+ "broken": []
+}
