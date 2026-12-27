@@ -148,6 +148,8 @@ Policies are described in [`src/policy.ts`](../src/policy.ts). The strongest sim
 
 **Metric.** "Outage seconds" is the number of failed user requests divided by the fleet's normal request rate: 10 means as much harm as the whole fleet being down for 10 s. It counts every user request from release until 700 s later, including failures that an outside fault would have caused anyway; those are listed separately.
 
+**Outcome.** T1 to T5 met. T6 met on the 20 situations and missed on the ten held-out ones, so the simple policy is the recommendation. Details, and T7, are in the [README](../README.md#targets-set-beforehand).
+
 ## 10. Decisions
 
 See [decisions](decisions/README.md).

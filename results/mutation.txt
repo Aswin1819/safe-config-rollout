@@ -18,10 +18,10 @@ caught  I7 drop the old version  <- a crash at any save, stored or not, leaves a
 caught  I6 believe a decision that could not be stored  <- I6, I7: if storing fails, neither the control plane nor a node believes what it could not store
 caught  I7 believe a change that could not be stored  <- I6, I7: if storing fails, neither the control plane nor a node believes what it could not store
 caught  I5 count on dead nodes  <- I5: silent nodes are not counted on, and a cell that is short anyway does not block others
-MISSED  A wave passes although nobody in it serves users
+caught  A wave passes although nobody in it serves users  <- a wave of nodes without traffic does not pass
 caught  I8 never repair a drifted node  <- random histories hold when messages are late, repeated and out of order
 caught  A wave passes on silence  <- random histories hold for every policy with waves and a local rule
 caught  Old answers count as evidence  <- compare: answers older than the trouble do not count
 caught  An idle node counts as proof  <- compare: answers older than the trouble do not count
 
-24 of 25 caught
+25 of 25 caught

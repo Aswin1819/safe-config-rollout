@@ -10,3 +10,5 @@
 | D. Vote among peers before going back | Coordinated | Needs a quorum exactly when the network is broken | 3 | 4 | 3 | 3 | 1 | 4 | 46 |
 
 **Decision: C**, with A and B kept as measured alternatives. The score favours C partly for learning value; whether it is worth its complexity is a question for the results, not the score.
+
+**After measuring.** It was not. A long timer plus "go back when sick and cut off" (a mix of A and B that the table does not list) came close on the published situations, 186 against 151 outage seconds, and won the held-out ones, 60 against 631. The comparison stays in the code as the thing that was tested, not as the recommendation.
